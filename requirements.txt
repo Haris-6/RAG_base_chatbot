@@ -1,0 +1,30 @@
+# Core framework
+fastapi
+uvicorn
+
+# Frontend (optional for testing UI)
+streamlit
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-huggingface
+langchain-openai
+sentence-transformers
+chromadb
+
+# PDF processing
+pypdf
+
+# Environment management
+python-dotenv
+
+# HTTP requests
+requests
+
+# HuggingFace and ML
+huggingface_hub
+torch
+transformers
+faiss-cpu==1.12.0
+wikipedia-api

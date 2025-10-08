@@ -1,0 +1,2762 @@
+[
+    {
+        "id": 1,
+        "content": "1. Introduction to Psychiatry (Expanded) \nPsychiatry is a specialized branch of medicine that focuses on the study, diagnosis, \ntreatment, and prevention of mental, emotional, and behavioral disorders. It stands \nat the intersection of the biological sciences and the social sciences, integrating \nknowledge from neuroscience, psychology, pharmacology, and sociology to provide \nholistic care for individuals experiencing mental health challenges.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 0,
+            "page_label": "1"
+        }
+    },
+    {
+        "id": 2,
+        "content": "Unlike psychology, which primarily emphasizes behavioral and cognitive processes, \npsychiatry incorporates medical training, allowing psychiatrists to use a combination \nof psychotherapy, medications, and biological interventions. This unique dual role \nenables psychiatrists to address both the psychological and physiological dimensions \nof mental illness. \nEvolution of Psychiatry \nThe role of psychiatry has evolved significantly over the centuries:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 0,
+            "page_label": "1"
+        }
+    },
+    {
+        "id": 3,
+        "content": "• Early History: Mental illness was often misunderstood and attributed to \nsupernatural causes. Patients were frequently confined in asylums with minimal \ntreatment. \n• 19th & 20th Century: The field began to modernize, with Emil Kraepelin \nintroducing systematic classification of mental disorders and Sigmund Freud \npioneering psychoanalysis. \n• Mid-20th Century: The advent of psychopharmacology (e.g., antipsychotics,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 0,
+            "page_label": "1"
+        }
+    },
+    {
+        "id": 4,
+        "content": "antidepressants) revolutionized care, allowing many patients to live outside \ninstitutions. \n• Modern Era: Psychiatry is now neuroscience-driven, focusing on brain imaging, \ngenetics, and evidence-based therapies. The emphasis has shifted toward \ncommunity psychiatry, integrated care, and reducing stigma around mental \nillness. \nCore Functions of Psychiatry \n1. Assessment & Diagnosis – Psychiatrists evaluate symptoms through interviews,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 0,
+            "page_label": "1"
+        }
+    },
+    {
+        "id": 5,
+        "content": "psychological testing, and medical examinations. They consider biological, \npsychological, and social contributors (the biopsychosocial model). \n2. Treatment – This may include psychotherapy, medications (antidepressants, \nantipsychotics, mood stabilizers, etc.), or newer interventions such as \ntranscranial magnetic stimulation (TMS) and electroconvulsive therapy (ECT) \nfor treatment-resistant cases.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 0,
+            "page_label": "1"
+        }
+    },
+    {
+        "id": 6,
+        "content": "3. Prevention & Education – Modern psychiatry emphasizes early intervention, \ncommunity outreach, and patient/family education to prevent relapse and \nsupport long-term recovery. \n4. Research & Innovation – Psychiatrists contribute to advancing understanding of \nmental illness through studies in genetics, neurochemistry, and treatment \noutcomes. \nCase Example \nA 32-year-old woman presents with persistent sadness, fatigue, and thoughts of",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 1,
+            "page_label": "2"
+        }
+    },
+    {
+        "id": 7,
+        "content": "worthlessness. A psychiatrist evaluates her not only for major depressive disorder, \nbut also screens for contributing factors: \n• Biological: Thyroid dysfunction, family history of depression. \n• Psychological: Cognitive distortions such as negative self-talk. \n• Social: Recent job loss and limited social support. \nThis comprehensive evaluation allows the psychiatrist to create a personalized \ntreatment plan combining antidepressant medication with cognitive-behavioral",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 1,
+            "page_label": "2"
+        }
+    },
+    {
+        "id": 8,
+        "content": "therapy (CBT), while encouraging social support and lifestyle adjustments. \n \n2. Classification Systems in Psychiatry (DSM-5-TR & ICD-11) \nPsychiatry relies on standardized classification systems to ensure accurate \ndiagnosis, treatment, research, and communication across different healthcare \nsettings. Without common diagnostic frameworks, clinicians might interpret symptoms \ninconsistently, leading to misdiagnosis and ineffective treatment. The two major",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 1,
+            "page_label": "2"
+        }
+    },
+    {
+        "id": 9,
+        "content": "systems in use today are the DSM-5-TR (Diagnostic and Statistical Manual of Mental \nDisorders, Text Revision) and the ICD-11 (International Classification of Diseases, \n11th Revision). \n \nDSM-5-TR (United States Focused) \n• Published by the American Psychiatric Association (APA), the DSM-5-TR is \nprimarily used in the United States but also influences clinical practice \nworldwide. \n• It provides categorical diagnostic criteria for hundreds of mental disorders,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 1,
+            "page_label": "2"
+        }
+    },
+    {
+        "id": 10,
+        "content": "organized into groups such as mood disorders, anxiety disorders, psychotic \ndisorders, neurodevelopmental disorders, and substance-related disorders. \n• Each disorder in the DSM-5-TR includes:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 1,
+            "page_label": "2"
+        }
+    },
+    {
+        "id": 11,
+        "content": "o Diagnostic features (core symptoms required) \no Associated features (common but not required symptoms) \no Prevalence data \no Risk and prognostic factors \no Differential diagnosis (conditions to rule out) \n• Clinical Utility: The DSM-5-TR allows clinicians to use specific criteria checklists \nto reduce subjectivity in diagnosis. For example, diagnosing Major Depressive \nDisorder (MDD) requires at least five symptoms (including depressed mood or \nanhedonia) lasting at least two weeks.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 2,
+            "page_label": "3"
+        }
+    },
+    {
+        "id": 12,
+        "content": "anhedonia) lasting at least two weeks. \n \nICD-11 (Global Standard) \n• Published by the World Health Organization (WHO), the ICD-11 is used in over \n190 countries. \n• While it includes psychiatric disorders, it also covers the entire spectrum of \nmedical diseases, making it the global standard for health data, billing, and \nepidemiology. \n• The ICD-11 provides a broader and more flexible framework, often \nemphasizing cultural context and applicability across diverse healthcare \nsystems.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 2,
+            "page_label": "3"
+        }
+    },
+    {
+        "id": 13,
+        "content": "systems. \n• Compared to the DSM, ICD-11 is often less detailed, but it is more practical for \nglobal use, especially in low- and middle-income countries where highly \nspecialized criteria may not be feasible. \n• Example: In ICD-11, depressive disorders may be described with fewer \ncategorical checklists than DSM-5-TR, allowing for clinical judgment and cultural \nadaptation. \n \nComparison Between DSM-5-TR and ICD-11 \nFeature DSM-5-TR ICD-11",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 2,
+            "page_label": "3"
+        }
+    },
+    {
+        "id": 14,
+        "content": "Feature DSM-5-TR ICD-11 \nGoverning Body American Psychiatric Association World Health Organization \nScope Psychiatry-specific Covers all medical conditions \nPrimary Use US clinical practice, research Global health, billing, epidemiology",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 2,
+            "page_label": "3"
+        }
+    },
+    {
+        "id": 15,
+        "content": "Feature DSM-5-TR ICD-11 \nApproach Categorical, checklist-based Broader, cultural-contextual \nDetail Level Highly detailed diagnostic criteria More flexible, adaptable \nUpdates Text revisions (DSM-5-TR) ICD periodically revised globally \n \nImportance of Accurate Classification \nAccurate classification is critical for: \n1. Treatment Selection – For example, distinguishing bipolar disorder from major \ndepressive disorder is essential, because treating bipolar depression with",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 3,
+            "page_label": "4"
+        }
+    },
+    {
+        "id": 16,
+        "content": "antidepressants without a mood stabilizer can worsen symptoms and trigger \nmania. \n2. Communication Across Professionals – A shared classification system ensures \nthat psychiatrists, psychologists, primary care physicians, and researchers all \nunderstand the diagnosis in the same way. \n3. Research and Policy – Epidemiological studies, drug trials, and mental health \npolicies depend on standardized categories. \n4. Insurance and Billing – In many healthcare systems, a diagnosis must be",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 3,
+            "page_label": "4"
+        }
+    },
+    {
+        "id": 17,
+        "content": "documented according to DSM or ICD codes for treatment reimbursement. \n \nClinical Note \nA patient presenting with severe depressive symptoms may initially appear to have \nMajor Depressive Disorder. However, further assessment reveals a history of episodic \nelevated mood, reduced need for sleep, and increased goal-directed activity. This \npoints to Bipolar II Disorder rather than unipolar depression. \n• If classified as depression only (DSM/ICD misclassification): The patient may",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 3,
+            "page_label": "4"
+        }
+    },
+    {
+        "id": 18,
+        "content": "be prescribed SSRIs, which could worsen mood cycling. \n• If correctly classified as bipolar disorder: The treatment plan includes mood \nstabilizers (e.g., lithium, valproate) or atypical antipsychotics, preventing \npotential harm. \n \n3. Neurobiology of Mental Illness (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 3,
+            "page_label": "4"
+        }
+    },
+    {
+        "id": 19,
+        "content": "Understanding the neurobiology of mental illness is central to modern psychiatry. \nMental disorders are not simply the result of “weakness of character” or purely \nenvironmental factors; they are strongly connected to brain structure, function, and \nneurochemical processes. Advances in neuroscience, genetics, and brain imaging \nhave provided significant insights into how biological mechanisms contribute to \npsychiatric conditions. \n \n1. Neurotransmitter Systems and Mental Illness",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 4,
+            "page_label": "5"
+        }
+    },
+    {
+        "id": 20,
+        "content": "1. Neurotransmitter Systems and Mental Illness \nNeurotransmitters are chemical messengers that regulate communication between \nneurons. Imbalances or dysfunctions in these systems are strongly associated with \npsychiatric disorders: \n• Serotonin (5-HT): \no Regulates mood, sleep, appetite, and cognition. \no Low serotonin activity is linked to major depressive disorder and \ngeneralized anxiety disorder. \no Many antidepressants, such as SSRIs (Selective Serotonin Reuptake",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 4,
+            "page_label": "5"
+        }
+    },
+    {
+        "id": 21,
+        "content": "Inhibitors), work by increasing serotonin availability. \n• Dopamine: \no Central to motivation, reward, and movement. \no Overactivity of dopamine pathways (especially in the mesolimbic system) \nis associated with schizophrenia and psychotic symptoms \n(hallucinations, delusions). \no Underactivity in certain areas is linked to Parkinson’s disease and \nsymptoms of reduced motivation (anhedonia). \no Dopamine dysregulation also plays a role in substance use disorders. \n• Norepinephrine (NE):",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 4,
+            "page_label": "5"
+        }
+    },
+    {
+        "id": 22,
+        "content": "• Norepinephrine (NE): \no Involved in alertness, arousal, and the body’s stress response. \no Low norepinephrine levels are associated with depression, particularly \nfatigue and concentration problems. \no Excessive NE activity can contribute to anxiety disorders and \nhyperarousal in PTSD. \n• Gamma-Aminobutyric Acid (GABA):",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 4,
+            "page_label": "5"
+        }
+    },
+    {
+        "id": 23,
+        "content": "o The brain’s primary inhibitory neurotransmitter, which “calms” neuronal \nfiring. \no Low GABA activity is associated with anxiety disorders, insomnia, and \nseizures. \no Benzodiazepines enhance GABA function, explaining their rapid anti-\nanxiety effect (though with dependence risks). \n• Glutamate: \no The main excitatory neurotransmitter in the brain. \no Dysregulation of glutamate signaling is implicated in schizophrenia \n(cognitive symptoms and negative symptoms) and neurodegenerative",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 5,
+            "page_label": "6"
+        }
+    },
+    {
+        "id": 24,
+        "content": "disorders. \no Emerging treatments (e.g., ketamine for depression) target glutamate \npathways. \n \n2. Brain Structure and Connectivity \nNeuroimaging techniques (MRI, fMRI, PET scans) have revealed structural and \nfunctional brain abnormalities in psychiatric disorders: \n• Schizophrenia: Reduced gray matter volume, altered connectivity between \nfrontal and temporal lobes, and enlarged ventricles. These changes correlate \nwith cognitive impairments and psychotic symptoms.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 5,
+            "page_label": "6"
+        }
+    },
+    {
+        "id": 25,
+        "content": "• Depression: Reduced hippocampal volume, reflecting chronic stress and \nneurotoxicity. Abnormal activity in the prefrontal cortex and amygdala is \nassociated with emotional dysregulation. \n• Anxiety Disorders: Hyperactivity in the amygdala (fear processing center) and \ndecreased regulation from the prefrontal cortex. \n• Addiction: Dysfunction in the reward circuitry (nucleus accumbens, ventral \ntegmental area), leading to compulsive drug-seeking behaviors. \n \n3. Genetics and Heritability",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 5,
+            "page_label": "6"
+        }
+    },
+    {
+        "id": 26,
+        "content": "3. Genetics and Heritability \nMental illnesses often run in families, but no single “mental illness gene” exists. \nInstead, they follow polygenic inheritance, where multiple genes contribute small \neffects, interacting with environmental stressors.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 5,
+            "page_label": "6"
+        }
+    },
+    {
+        "id": 27,
+        "content": "• Schizophrenia: Highly heritable (≈80%). Multiple susceptibility genes affect \ndopamine regulation, synaptic pruning, and neural connectivity. \n• Bipolar Disorder: Strong genetic basis, with many overlapping risk genes with \nschizophrenia. \n• Autism Spectrum Disorders: Involves hundreds of genes affecting brain \ndevelopment, synapse formation, and communication pathways. \n• Gene-Environment Interaction: A genetic predisposition does not guarantee",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 6,
+            "page_label": "7"
+        }
+    },
+    {
+        "id": 28,
+        "content": "illness. Environmental stressors (trauma, substance abuse, chronic stress) can \n“activate” vulnerabilities in at-risk individuals. \n \n4. Integrative Models \nModern psychiatry embraces the biopsychosocial model, recognizing that mental \nillness emerges from the interaction of: \n• Biological factors: Neurotransmitters, brain circuits, genetics. \n• Psychological factors: Personality traits, coping skills, cognitive biases. \n• Social factors: Family support, cultural context, socioeconomic status.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 6,
+            "page_label": "7"
+        }
+    },
+    {
+        "id": 29,
+        "content": "This integrated perspective prevents reductionism and supports more holistic \ntreatment planning. \n \nClinical Case Example \nA 21-year-old university student develops hallucinations, delusional thinking, and \ndisorganized speech. Brain imaging shows reduced frontal lobe activity, and family \nhistory reveals an uncle with schizophrenia. Genetic predisposition, combined with \nrecent cannabis use, likely triggered symptom onset. Treatment with an antipsychotic",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 6,
+            "page_label": "7"
+        }
+    },
+    {
+        "id": 30,
+        "content": "targeting dopamine receptors stabilizes symptoms, while psychosocial support \naddresses stress management and academic reintegration. \n \n4. Schizophrenia & Psychotic Disorders (Expanded) \nSchizophrenia is a chronic and often severe psychiatric disorder that profoundly \naffects a person’s thoughts, emotions, behavior, and social functioning. It is \nclassified under the broader category of psychotic disorders, which also include",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 6,
+            "page_label": "7"
+        }
+    },
+    {
+        "id": 31,
+        "content": "schizoaffective disorder, brief psychotic disorder, delusional disorder, and \nschizophreniform disorder. The onset typically occurs in late adolescence or early",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 6,
+            "page_label": "7"
+        }
+    },
+    {
+        "id": 32,
+        "content": "adulthood, and the illness follows a variable course with periods of relapse and \nremission. \n \nCore Symptoms of Schizophrenia \nSchizophrenia is marked by a triad of positive, negative, and cognitive symptoms: \n1. Positive Symptoms (excesses or distortions of normal function): \no Hallucinations: Most commonly auditory (hearing voices), but may also \nbe visual, tactile, or olfactory. \no Delusions: Fixed false beliefs not grounded in reality (e.g., persecutory \ndelusions, grandiose beliefs).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 7,
+            "page_label": "8"
+        }
+    },
+    {
+        "id": 33,
+        "content": "delusions, grandiose beliefs). \no Disorganized Speech & Behavior: Tangential thinking, incoherence, \nunpredictable or inappropriate actions. \n2. Negative Symptoms (loss or reduction of normal function): \no Affective Flattening: Diminished emotional expression. \no Alogia: Reduced speech output. \no Avolition: Lack of motivation to initiate or sustain activities. \no Social Withdrawal & Anhedonia: Loss of interest in previously enjoyable \nactivities and relationships. \n3. Cognitive Symptoms:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 7,
+            "page_label": "8"
+        }
+    },
+    {
+        "id": 34,
+        "content": "3. Cognitive Symptoms: \no Impaired working memory, attention, and executive function. \no Difficulty organizing thoughts, planning, and problem-solving. \no Cognitive deficits often persist even when positive symptoms improve \nand significantly impair occupational and social recovery. \n \nEtiology & Neurobiology \nThe exact cause of schizophrenia remains unknown, but several factors contribute: \n• Neurotransmitter Hypotheses: Dopamine dysregulation (hyperactivity in",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 7,
+            "page_label": "8"
+        }
+    },
+    {
+        "id": 35,
+        "content": "mesolimbic pathways linked to positive symptoms; hypoactivity in prefrontal \ncortex linked to negative symptoms). Glutamate dysfunction also implicated. \n• Brain Imaging: Enlarged ventricles, reduced cortical volume, and abnormal \nconnectivity between brain regions.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 7,
+            "page_label": "8"
+        }
+    },
+    {
+        "id": 36,
+        "content": "• Genetics: Strong heritability (≈80%); polygenic inheritance with many risk genes \ninvolved. \n• Environmental Factors: Prenatal infections, obstetric complications, \npsychosocial stressors, and substance use (e.g., cannabis) increase risk. \n \nDiagnosis & Classification \n• DSM-5-TR Criteria: Requires at least two core symptoms (delusions, \nhallucinations, disorganized speech, disorganized/catatonic behavior, negative \nsymptoms) lasting at least 6 months, with functional decline.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 8,
+            "page_label": "9"
+        }
+    },
+    {
+        "id": 37,
+        "content": "• Differential Diagnosis: Conditions such as bipolar disorder with psychotic \nfeatures, schizoaffective disorder, severe depression with psychosis, \nsubstance-induced psychosis, or medical conditions (e.g., epilepsy, brain \ntumors) must be ruled out. \n \nTreatment Approaches \n1. Pharmacological Management: \no Antipsychotics (First-Line): \n▪ Typical (First-Generation): Haloperidol, chlorpromazine. Effective \nfor positive symptoms but higher risk of extrapyramidal side \neffects (EPS).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 8,
+            "page_label": "9"
+        }
+    },
+    {
+        "id": 38,
+        "content": "effects (EPS). \n▪ Atypical (Second-Generation): Risperidone, olanzapine, \nquetiapine, clozapine. Better tolerated, effective for both positive \nand negative symptoms. Clozapine is reserved for treatment-\nresistant cases. \no Side Effects: Weight gain, metabolic syndrome, sedation, tardive \ndyskinesia (with long-term use). \n2. Psychosocial & Psychotherapeutic Interventions: \no Cognitive-Behavioral Therapy (CBT): Helps patients challenge \ndelusional thinking and improve coping skills.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 8,
+            "page_label": "9"
+        }
+    },
+    {
+        "id": 39,
+        "content": "delusional thinking and improve coping skills. \no Family Therapy & Psychoeducation: Reduces relapse risk by fostering \nsupportive environments. \no Social Skills Training & Rehabilitation: Supports reintegration into \ncommunity, employment, and independent living.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 8,
+            "page_label": "9"
+        }
+    },
+    {
+        "id": 40,
+        "content": "3. Integrated Care Models: \no Early intervention programs (e.g., Coordinated Specialty Care) show \nbetter long-term outcomes when treatment begins soon after the first \npsychotic episode. \n \nPrognosis \n• About one-third of patients experience significant improvement with treatment, \none-third show partial improvement, and one-third have persistent symptoms. \n• Better prognosis is linked to: later age of onset, good premorbid functioning, \nstrong family support, and adherence to treatment.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 9,
+            "page_label": "10"
+        }
+    },
+    {
+        "id": 41,
+        "content": "• Poor prognosis correlates with: early onset, male gender, high negative \nsymptoms, and comorbid substance abuse. \n \nCase Example \nA 25-year-old man reports hearing voices commanding him to quit his job. Over time, \nhe develops paranoid delusions that his coworkers are conspiring against him. His \nfunctioning declines as he isolates himself socially. After evaluation, he is diagnosed \nwith schizophrenia. \n• Treatment Plan: Initiated on risperidone, later transitioned to olanzapine due to",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 9,
+            "page_label": "10"
+        }
+    },
+    {
+        "id": 42,
+        "content": "side effects. He participates in CBT to address paranoid beliefs and is enrolled in \na vocational rehabilitation program. With treatment, his hallucinations decrease, \nand he gradually re-engages with his family and work. \n \n5. Mood Disorders (Expanded) \nMood disorders are a category of psychiatric conditions characterized by disturbances \nin emotional state, energy levels, and daily functioning. These conditions are among",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 9,
+            "page_label": "10"
+        }
+    },
+    {
+        "id": 43,
+        "content": "the most common in psychiatry and can cause significant impairment in personal, \nsocial, and occupational life. The two primary mood disorders are Major Depressive \nDisorder (MDD) and Bipolar Disorder (BD). \n \nMajor Depressive Disorder (MDD)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 9,
+            "page_label": "10"
+        }
+    },
+    {
+        "id": 44,
+        "content": "Definition: A condition marked by at least two weeks of persistent low mood or loss of \ninterest (anhedonia), accompanied by other cognitive, emotional, and physical \nsymptoms. \nCore Symptoms: \n• Persistent sadness, tearfulness, or emptiness. \n• Loss of interest in previously enjoyable activities. \n• Fatigue and decreased energy. \n• Feelings of worthlessness, excessive guilt, or hopelessness. \n• Impaired concentration and decision-making.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 10,
+            "page_label": "11"
+        }
+    },
+    {
+        "id": 45,
+        "content": "• Impaired concentration and decision-making. \n• Changes in appetite and sleep (insomnia or hypersomnia). \n• Psychomotor agitation or retardation. \n• Suicidal thoughts or behaviors. \nTreatment Approaches: \n1. Pharmacological: \no First-line: SSRIs (e.g., fluoxetine, sertraline), SNRIs, bupropion, \nmirtazapine. \no Augmentation: Lithium, atypical antipsychotics, or thyroid hormone for \ntreatment-resistant cases. \n2. Psychotherapy:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 10,
+            "page_label": "11"
+        }
+    },
+    {
+        "id": 46,
+        "content": "treatment-resistant cases. \n2. Psychotherapy: \no Cognitive-Behavioral Therapy (CBT): Helps patients restructure negative \nthought patterns. \no Interpersonal Therapy (IPT): Focuses on relationship dynamics and role \ntransitions. \no Psychodynamic Therapy: Explores unconscious conflicts and past \nexperiences. \n3. Biological Treatments: \no Electroconvulsive Therapy (ECT): Effective for severe, treatment-\nresistant, or suicidal depression.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 10,
+            "page_label": "11"
+        }
+    },
+    {
+        "id": 47,
+        "content": "resistant, or suicidal depression. \no Newer Options: Transcranial Magnetic Stimulation (TMS), ketamine \ninfusions, and esketamine nasal spray. \nPrognosis:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 10,
+            "page_label": "11"
+        }
+    },
+    {
+        "id": 48,
+        "content": "• Many patients recover with treatment, but recurrence is common. Preventive \nstrategies include medication maintenance and psychotherapy follow-up. \n \nBipolar Disorder (BD) \nDefinition: A chronic mood disorder characterized by alternating manic/hypomanic \nand depressive episodes. \nManic Episode Symptoms: \n• Elevated or irritable mood for at least 1 week. \n• Increased energy, decreased need for sleep. \n• Inflated self-esteem or grandiosity. \n• Rapid speech, racing thoughts.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 11,
+            "page_label": "12"
+        }
+    },
+    {
+        "id": 49,
+        "content": "• Rapid speech, racing thoughts. \n• Impulsivity, risky behaviors (e.g., reckless spending, sexual indiscretions). \nDepressive Episode Symptoms: \n• Similar to MDD symptoms, often lasting weeks or months. \n• Depressive episodes may be more functionally disabling than mania. \nTypes of Bipolar Disorder: \n• Bipolar I Disorder: At least one full manic episode, often with depressive \nepisodes. \n• Bipolar II Disorder: At least one hypomanic episode and one major depressive \nepisode (no full mania).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 11,
+            "page_label": "12"
+        }
+    },
+    {
+        "id": 50,
+        "content": "episode (no full mania). \n• Cyclothymic Disorder: Chronic fluctuations between mild hypomanic and \ndepressive symptoms over at least 2 years. \nTreatment Approaches: \n1. Mood Stabilizers: \no Lithium: Gold standard for both acute mania and maintenance; reduces \nsuicide risk. \no Anticonvulsants: Valproate, lamotrigine, carbamazepine. \n2. Antipsychotics: \no Atypical antipsychotics (e.g., quetiapine, olanzapine, risperidone) are \nused for mania and bipolar depression.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 11,
+            "page_label": "12"
+        }
+    },
+    {
+        "id": 51,
+        "content": "3. Adjunctive Therapies: \no Psychoeducation, sleep regulation, and relapse prevention strategies. \no CBT and family-focused therapy to enhance adherence and coping. \n4. Avoidance of Antidepressant Monotherapy: \no Using antidepressants without a mood stabilizer can trigger manic \nswitches or rapid cycling. \nPrognosis: \n• Bipolar disorder is lifelong, but with proper treatment many patients achieve \nfunctional recovery. \n• Risk of suicide is high; continuous monitoring is essential.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 12,
+            "page_label": "13"
+        }
+    },
+    {
+        "id": 52,
+        "content": "Neurobiology of Mood Disorders \n• Monoamine Dysregulation: Serotonin, norepinephrine, and dopamine \nimbalances contribute to both depression and bipolar disorder. \n• HPA Axis Dysfunction: Chronic stress alters cortisol regulation, impacting \nmood stability. \n• Circadian Rhythm Disruption: Irregular sleep-wake cycles are strongly linked \nwith bipolar episodes. \n• Neuroplasticity: Reduced hippocampal volume and impaired synaptic plasticity \nare observed in depression. \n \nCase Example",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 12,
+            "page_label": "13"
+        }
+    },
+    {
+        "id": 53,
+        "content": "are observed in depression. \n \nCase Example \nA 40-year-old businessman alternates between periods of elevated energy, reduced \nsleep, and reckless financial decisions, followed by weeks of hopelessness, fatigue, \nand suicidal thoughts. He is diagnosed with Bipolar I Disorder. \n• Treatment Plan: Initiated on lithium for mood stabilization, quetiapine for acute \nmanic symptoms, and enrolled in psychoeducation therapy to improve \nmedication adherence and identify early relapse signs.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 12,
+            "page_label": "13"
+        }
+    },
+    {
+        "id": 54,
+        "content": "6. Anxiety & Related Disorders (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 12,
+            "page_label": "13"
+        }
+    },
+    {
+        "id": 55,
+        "content": "Anxiety disorders are among the most prevalent psychiatric conditions, affecting \nmillions worldwide. They are characterized by excessive fear, worry, or behavioral \ndisturbances that go beyond normal stress responses. While occasional anxiety is part \nof everyday life, pathological anxiety is persistent, disproportionate, and functionally \nimpairing. \nThe main categories include: \n• Generalized Anxiety Disorder (GAD) \n• Panic Disorder \n• Phobias (Specific, Social, and Agoraphobia)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 13,
+            "page_label": "14"
+        }
+    },
+    {
+        "id": 56,
+        "content": "• Phobias (Specific, Social, and Agoraphobia) \n• Other related conditions (e.g., separation anxiety, selective mutism, illness \nanxiety disorder). \n \nGeneralized Anxiety Disorder (GAD) \nDefinition: A chronic condition marked by excessive, uncontrollable worry about \nmultiple aspects of daily life (work, health, relationships, finances) lasting at least 6 \nmonths. \nCore Symptoms: \n• Excessive worry occurring most days. \n• Restlessness, feeling “on edge. ”",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 13,
+            "page_label": "14"
+        }
+    },
+    {
+        "id": 57,
+        "content": "• Restlessness, feeling “on edge. ” \n• Fatigue and difficulty concentrating. \n• Muscle tension. \n• Sleep disturbance (insomnia, restless sleep). \n• Irritability. \nImpact: GAD can interfere with productivity, decision-making, and relationships, as \npatients often anticipate worst-case scenarios. \n \nPanic Disorder \nDefinition: A condition marked by recurrent, unexpected panic attacks, followed by \npersistent concern about future attacks or behavioral changes to avoid them.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 13,
+            "page_label": "14"
+        }
+    },
+    {
+        "id": 58,
+        "content": "Panic Attack Symptoms: \n• Sudden onset of intense fear or discomfort.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 13,
+            "page_label": "14"
+        }
+    },
+    {
+        "id": 59,
+        "content": "• Palpitations, chest pain, or shortness of breath. \n• Dizziness, trembling, sweating. \n• Feeling of choking or loss of control. \n• Fear of dying or “going crazy. ” \nCourse: Panic disorder often leads to agoraphobia, where patients avoid public spaces \nfor fear of attacks in places where escape may be difficult. \n \nPhobias \nDefinition: Intense and irrational fear of specific objects, situations, or social \ncircumstances. \nTypes:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 14,
+            "page_label": "15"
+        }
+    },
+    {
+        "id": 60,
+        "content": "circumstances. \nTypes: \n1. Specific Phobias: Fear of objects/situations (e.g., spiders, flying, heights). \n2. Social Anxiety Disorder (Social Phobia): Intense fear of being judged or \nembarrassed in social settings (e.g., public speaking, eating in public). \n3. Agoraphobia: Fear of being in situations where escape might be difficult \n(crowded places, buses, markets). \nImpact: Phobias often result in avoidance behavior that restricts personal, social, and \nprofessional life.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 14,
+            "page_label": "15"
+        }
+    },
+    {
+        "id": 61,
+        "content": "professional life. \n \nTreatment Approaches \n1. Pharmacological: \no First-line: SSRIs (sertraline, paroxetine) and SNRIs (venlafaxine, \nduloxetine). \no Short-term relief: Benzodiazepines (e.g., lorazepam, alprazolam), but \nlimited use due to tolerance and dependence. \no Adjunctive options: Buspirone (for GAD), beta-blockers (for performance \nanxiety). \n2. Psychological Therapies: \no Cognitive-Behavioral Therapy (CBT): Targets irrational thoughts and \nworry cycles.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 14,
+            "page_label": "15"
+        }
+    },
+    {
+        "id": 62,
+        "content": "o Exposure Therapy (Systematic Desensitization): Gradual, controlled \nexposure to feared stimuli to reduce avoidance behaviors. \no Mindfulness & Relaxation Training: Helps reduce physiological \nhyperarousal. \n3. Lifestyle & Supportive Interventions: \no Sleep hygiene, regular physical activity, and reduction of caffeine and \nstimulants. \no Stress management techniques (yoga, breathing exercises). \n \nNeurobiology of Anxiety",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 15,
+            "page_label": "16"
+        }
+    },
+    {
+        "id": 63,
+        "content": "Neurobiology of Anxiety \n• Amygdala Hyperactivity: Central in fear processing and threat detection. \n• Prefrontal Cortex Dysregulation: Impaired ability to regulate fear responses. \n• Neurotransmitters: \no Low GABA activity → reduced inhibition, heightened anxiety. \no Increased norepinephrine → hyperarousal and panic. \no Serotonin dysfunction → contributes to generalized worry and obsessive \nfears. \n \nCase Example \nA 28-year-old teacher avoids public speaking due to overwhelming fear of",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 15,
+            "page_label": "16"
+        }
+    },
+    {
+        "id": 64,
+        "content": "embarrassment, experiencing sweating, tremors, and heart palpitations before class \npresentations. Despite preparing thoroughly, she becomes so anxious that she \ndelegates speaking tasks to colleagues. She is diagnosed with Social Anxiety Disorder. \n• Treatment Plan: Initiated on an SSRI (sertraline), enrolled in CBT with exposure \ntherapy targeting classroom situations, and provided beta-blockers for short-\nterm performance anxiety relief.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 15,
+            "page_label": "16"
+        }
+    },
+    {
+        "id": 65,
+        "content": "term performance anxiety relief. \n \n7. Obsessive-Compulsive & Trauma Disorders (Expanded) \nObsessive-Compulsive Disorder (OCD) and Trauma-Related Disorders are distinct but \noften overlapping in their intrusive, distressing nature. Both conditions disrupt daily \nlife and are associated with heightened stress responses, maladaptive coping, and \nsignificant functional impairment.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 15,
+            "page_label": "16"
+        }
+    },
+    {
+        "id": 66,
+        "content": "Obsessive-Compulsive Disorder (OCD) \nDefinition: \nOCD is characterized by the presence of: \n1. Obsessions – Recurrent, unwanted, intrusive thoughts, urges, or images that \ncause significant anxiety. \n2. Compulsions – Repetitive behaviors or mental acts performed in response to \nobsessions, aimed at reducing distress or preventing feared outcomes. \nCommon Obsessions: \n• Fear of contamination (germs, dirt, illness). \n• Fear of harming others or making mistakes.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 16,
+            "page_label": "17"
+        }
+    },
+    {
+        "id": 67,
+        "content": "• Fear of harming others or making mistakes. \n• Intrusive sexual or aggressive thoughts. \n• Need for symmetry, exactness, or order. \nCommon Compulsions: \n• Excessive washing or cleaning. \n• Checking (locks, stoves, appliances). \n• Repeating words, counting, or rituals. \n• Arranging or ordering items until “just right. ” \nCourse: \nOCD typically begins in adolescence or early adulthood and may persist chronically if \nuntreated. \nImpact:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 16,
+            "page_label": "17"
+        }
+    },
+    {
+        "id": 68,
+        "content": "untreated. \nImpact: \nDaily routines are disrupted. For example, an individual may spend hours washing \nhands or re-checking doors, leading to functional impairment in work, school, or \nrelationships. \n \nTrauma- and Stressor-Related Disorders \nThe most significant in this group is Post-Traumatic Stress Disorder (PTSD), though \nAcute Stress Disorder (ASD) and Adjustment Disorders also fall under this category. \nPost-Traumatic Stress Disorder (PTSD)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 16,
+            "page_label": "17"
+        }
+    },
+    {
+        "id": 69,
+        "content": "Definition: PTSD develops after exposure to a traumatic event such as combat, sexual \nassault, natural disaster, or accident. \nCore Symptom Clusters: \n1. Intrusion Symptoms – Flashbacks, nightmares, intrusive thoughts, \npsychological distress when reminded of trauma. \n2. Avoidance – Avoiding places, people, or situations associated with trauma. \n3. Negative Alterations in Cognition and Mood – Emotional numbness, guilt, \ndetachment, or persistent negative beliefs (“The world is unsafe”).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 17,
+            "page_label": "18"
+        }
+    },
+    {
+        "id": 70,
+        "content": "4. Hyperarousal – Irritability, exaggerated startle response, hypervigilance, \ndifficulty sleeping, concentration problems. \nRisk Factors: \n• Pre-existing mental illness. \n• Lack of social support after trauma. \n• Repeated or prolonged trauma exposure. \n \nTreatment Approaches \nPharmacological: \n• SSRIs (sertraline, fluoxetine, paroxetine): First-line for both OCD and PTSD. \n• Clomipramine: Effective in OCD but less commonly used due to side effects.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 17,
+            "page_label": "18"
+        }
+    },
+    {
+        "id": 71,
+        "content": "• Adjuncts: Antipsychotics in resistant OCD, prazosin for PTSD-related \nnightmares. \nPsychological Therapies: \n• Cognitive-Behavioral Therapy (CBT): \no For OCD: Exposure and Response Prevention (ERP) – gradual exposure to \nfeared stimuli while resisting compulsions. \no For PTSD: Cognitive restructuring to challenge negative beliefs. \n• Exposure Therapy: Safely re-exposing individuals to trauma cues to reduce \navoidance and fear responses.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 17,
+            "page_label": "18"
+        }
+    },
+    {
+        "id": 72,
+        "content": "avoidance and fear responses. \n• Eye Movement Desensitization and Reprocessing (EMDR): Specific trauma-\nfocused therapy for PTSD that integrates eye movements with processing \ntraumatic memories.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 17,
+            "page_label": "18"
+        }
+    },
+    {
+        "id": 73,
+        "content": "Lifestyle & Supportive Care: \n• Psychoeducation for patients and families. \n• Stress reduction techniques (yoga, meditation). \n• Group therapy for veterans, survivors, or abuse victims. \n \nNeurobiology of OCD & PTSD \n• OCD: \no Overactivity in the orbitofrontal cortex, anterior cingulate cortex, and \nbasal ganglia. \no Dysregulation of serotonin pathways. \n• PTSD: \no Hyperactivation of the amygdala (fear center). \no Reduced volume and impaired regulation by the hippocampus (memory",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 18,
+            "page_label": "19"
+        }
+    },
+    {
+        "id": 74,
+        "content": "consolidation). \no Prefrontal cortex dysfunction, leading to poor regulation of fear \nresponses. \n \nCase Example \nA 35-year-old combat veteran reports recurrent nightmares of battlefield experiences, \nintense flashbacks when hearing loud noises, and avoidance of crowded places such \nas shopping malls. He becomes hypervigilant in public and struggles with sleep. His \nsymptoms align with PTSD. \nTreatment Plan: \n• Initiation of an SSRI (sertraline). \n• Referral for trauma-focused CBT and EMDR.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 18,
+            "page_label": "19"
+        }
+    },
+    {
+        "id": 75,
+        "content": "• Referral for trauma-focused CBT and EMDR. \n• Group therapy with other veterans for peer support. \n• Sleep hygiene counseling and prazosin for nightmares. \n \n8. Substance Use & Addiction Psychiatry (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 18,
+            "page_label": "19"
+        }
+    },
+    {
+        "id": 76,
+        "content": "Substance use and addiction psychiatry is a specialized field focused on the diagnosis, \ntreatment, and prevention of disorders related to the misuse of alcohol, drugs, and \nother addictive substances. These conditions are not simply moral or willpower issues \nbut complex medical illnesses involving brain neurobiology, psychological factors, \nand social influences. \n \nDefinition of Substance Use Disorder (SUD) \nA Substance Use Disorder is a chronic, relapsing condition characterized by:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 19,
+            "page_label": "20"
+        }
+    },
+    {
+        "id": 77,
+        "content": "• Loss of control over substance use. \n• Compulsive drug-seeking behavior. \n• Continued use despite harmful consequences (medical, psychological, \nsocial, or legal). \n• Cravings and withdrawal symptoms when attempting to stop. \nThe DSM-5-TR defines SUD severity as: \n• Mild: 2–3 symptoms. \n• Moderate: 4–5 symptoms. \n• Severe: 6 or more symptoms. \n \nCommonly Misused Substances \n1. Alcohol \no The most widely used addictive substance globally.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 19,
+            "page_label": "20"
+        }
+    },
+    {
+        "id": 78,
+        "content": "o Associated with liver disease, pancreatitis, hypertension, cognitive \ndecline, and psychiatric comorbidity. \no Withdrawal may cause tremors, hallucinations, seizures, and delirium \ntremens (DTs), which can be life-threatening. \n2. Opioids (heroin, prescription painkillers, fentanyl) \no Powerful analgesics with high risk of dependence. \no Produce euphoria, sedation, and respiratory depression. \no Overdose is a leading cause of accidental death worldwide.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 19,
+            "page_label": "20"
+        }
+    },
+    {
+        "id": 79,
+        "content": "3. Stimulants (cocaine, amphetamines, methamphetamine)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 19,
+            "page_label": "20"
+        }
+    },
+    {
+        "id": 80,
+        "content": "o Increase dopamine and norepinephrine, leading to euphoria, alertness, \nand hyperactivity. \no Associated with paranoia, aggression, psychosis, and cardiovascular \nrisks (heart attack, stroke). \n4. Cannabis (marijuana, THC concentrates) \no The most commonly used illicit drug. \no Can cause cognitive impairment, anxiety, amotivation, and in some \ncases, cannabis-induced psychosis. \no Long-term heavy use has been linked to reduced educational and \noccupational outcomes. \n5. Nicotine & Tobacco",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 20,
+            "page_label": "21"
+        }
+    },
+    {
+        "id": 81,
+        "content": "occupational outcomes. \n5. Nicotine & Tobacco \no Highly addictive and leading cause of preventable death worldwide. \no Strongly associated with lung cancer, COPD, heart disease. \n6. Other Substances \no Hallucinogens (LSD, psilocybin) → perceptual changes, potential for “bad \ntrips. ” \no Inhalants → rapid intoxication but cause severe brain and organ damage. \no Sedatives (benzodiazepines, barbiturates) → high dependence \npotential, dangerous withdrawal. \n \nNeurobiology of Addiction",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 20,
+            "page_label": "21"
+        }
+    },
+    {
+        "id": 82,
+        "content": "Neurobiology of Addiction \nAddiction is a brain disease involving dysfunction of the reward system: \n• Dopamine release in the nucleus accumbens reinforces drug use. \n• The prefrontal cortex (responsible for decision-making and impulse control) \nbecomes impaired, leading to compulsive use. \n• Chronic use leads to tolerance (needing more of the substance for effect) and \ndependence (withdrawal symptoms without it). \n \nTreatment Approaches \n1. Detoxification (Acute Withdrawal Management)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 20,
+            "page_label": "21"
+        }
+    },
+    {
+        "id": 83,
+        "content": "• Conducted in supervised medical settings. \n• Aims to safely manage withdrawal symptoms. \n• Often the first step but not sufficient alone for long-term recovery. \n2. Pharmacological Treatments \n• Alcohol Use Disorder: \no Naltrexone – reduces cravings. \no Acamprosate – stabilizes brain chemistry. \no Disulfiram – causes unpleasant reaction when alcohol is consumed. \n• Opioid Use Disorder: \no Methadone – opioid agonist, prevents withdrawal.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 21,
+            "page_label": "22"
+        }
+    },
+    {
+        "id": 84,
+        "content": "o Buprenorphine – partial agonist, reduces cravings and overdose risk. \no Naltrexone (extended-release) – opioid antagonist, prevents relapse. \n• Nicotine Dependence: \no Nicotine replacement therapy (patches, gums, lozenges). \no Varenicline and bupropion – reduce cravings and withdrawal. \n• Stimulant Use Disorder: \no No FDA-approved medications; research ongoing. \no Symptom-targeted treatment (e.g., antipsychotics for stimulant \npsychosis). \n3. Behavioral Therapies",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 21,
+            "page_label": "22"
+        }
+    },
+    {
+        "id": 85,
+        "content": "psychosis). \n3. Behavioral Therapies \n• Cognitive-Behavioral Therapy (CBT): Helps identify triggers and restructure \nthinking patterns. \n• Motivational Interviewing (MI): Enhances readiness to change and \ncommitment to recovery. \n• Contingency Management: Rewards patients for abstinence (voucher-based \nsystems). \n• 12-Step Programs (AA/NA): Peer-support groups promoting sobriety through \nstructured recovery principles. \n4. Integrated Treatment",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 21,
+            "page_label": "22"
+        }
+    },
+    {
+        "id": 86,
+        "content": "• Treats co-occurring mental disorders (e.g., depression, PTSD) along with SUD. \n• Improves long-term outcomes compared to treating each separately. \n \nPublic Health & Social Considerations \n• Substance use disorders are linked to homelessness, unemployment, \nincarceration, and family breakdown. \n• Stigma prevents many individuals from seeking treatment. \n• Prevention strategies (school education, early screening, harm reduction \nprograms) are crucial.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 22,
+            "page_label": "23"
+        }
+    },
+    {
+        "id": 87,
+        "content": "programs) are crucial. \n• Policies such as needle exchange programs, safe injection sites, and \nnaloxone distribution reduce overdose deaths. \n \nCase Example \nA 50-year-old man with chronic liver disease continues heavy alcohol consumption \ndespite repeated medical warnings. He reports strong cravings, inability to stop after \none drink, and withdrawal tremors when attempting abstinence. His condition worsens, \nleading to alcoholic cirrhosis. \nTreatment Plan:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 22,
+            "page_label": "23"
+        }
+    },
+    {
+        "id": 88,
+        "content": "leading to alcoholic cirrhosis. \nTreatment Plan: \n• Admission to a medically supervised detox unit for alcohol withdrawal \nmanagement. \n• Initiation of naltrexone to reduce cravings. \n• Enrolled in CBT and motivational interviewing sessions. \n• Referral to Alcoholics Anonymous for long-term peer support. \n• Ongoing management of liver disease in collaboration with hepatology. \n \n9. Personality Disorders (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 22,
+            "page_label": "23"
+        }
+    },
+    {
+        "id": 89,
+        "content": "9. Personality Disorders (Expanded) \nPersonality disorders are enduring patterns of inner experience and behavior that \ndeviate markedly from cultural expectations. These patterns are pervasive, inflexible, \nand stable over time, and they lead to significant distress or impairment in social, \noccupational, or personal functioning.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 22,
+            "page_label": "23"
+        }
+    },
+    {
+        "id": 90,
+        "content": "Unlike mood or psychotic disorders, personality disorders reflect long-standing traits \nrather than discrete episodes. Symptoms usually begin in adolescence or early \nadulthood and persist throughout life. \n \nGeneral Characteristics \nFor a diagnosis of a personality disorder, patterns must involve at least two of the \nfollowing domains: \n• Cognition: Distorted ways of perceiving self, others, or events. \n• Affectivity: Intensity, lability, or appropriateness of emotions.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 23,
+            "page_label": "24"
+        }
+    },
+    {
+        "id": 91,
+        "content": "• Interpersonal Functioning: Chronic difficulties in relationships. \n• Impulse Control: Poor regulation of behavior and decision-making. \n \nClassification: DSM-5 Clusters \nPersonality disorders are grouped into three clusters based on descriptive similarities: \n \nCluster A: Odd or Eccentric Disorders \n1. Paranoid Personality Disorder \no Pervasive distrust and suspicion of others. \no Interprets benign remarks as threatening. \no Reluctant to confide in others due to fear of betrayal.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 23,
+            "page_label": "24"
+        }
+    },
+    {
+        "id": 92,
+        "content": "2. Schizoid Personality Disorder \no Social detachment and limited emotional expression. \no Prefers solitary activities; indifferent to praise or criticism. \no Rarely seeks close relationships, including family bonds. \n3. Schizotypal Personality Disorder \no Acute social anxiety, eccentric behavior, and odd beliefs (magical \nthinking, superstitions). \no May display unusual speech patterns or dress. \no Increased risk of developing schizophrenia.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 23,
+            "page_label": "24"
+        }
+    },
+    {
+        "id": 93,
+        "content": "Cluster B: Dramatic, Emotional, or Erratic Disorders \n1. Borderline Personality Disorder (BPD) \no Instability in relationships, self-image, and emotions. \no Intense fear of abandonment. \no Impulsivity in areas such as spending, sex, or substance use. \no Recurrent self-harm or suicidal gestures. \n2. Antisocial Personality Disorder \no Disregard for rights of others and violation of societal norms. \no Deceitfulness, impulsivity, irritability, and aggression.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 24,
+            "page_label": "25"
+        }
+    },
+    {
+        "id": 94,
+        "content": "o Lack of remorse for harmful behavior. \no Must be at least 18 years old with evidence of conduct disorder before \nage 15. \n3. Histrionic Personality Disorder \no Excessive emotionality and attention-seeking behavior. \no Overly dramatic, sexually provocative, or theatrical. \no Shallow and rapidly shifting emotions. \n4. Narcissistic Personality Disorder \no Grandiosity, need for admiration, lack of empathy. \no Believes they are “special” or unique. \no Exploits others to achieve goals.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 24,
+            "page_label": "25"
+        }
+    },
+    {
+        "id": 95,
+        "content": "o Exploits others to achieve goals. \no Fragile self-esteem, easily injured by criticism. \n \nCluster C: Anxious or Fearful Disorders \n1. Avoidant Personality Disorder \no Social inhibition, feelings of inadequacy, hypersensitivity to criticism. \no Avoids social interactions despite desire for relationships. \n2. Dependent Personality Disorder",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 24,
+            "page_label": "25"
+        }
+    },
+    {
+        "id": 96,
+        "content": "o Excessive need to be taken care of. \no Difficulty making everyday decisions without reassurance. \no Fear of separation and inability to function independently. \n3. Obsessive-Compulsive Personality Disorder (OCPD) \no Preoccupation with orderliness, perfectionism, and control. \no Inflexible about rules, morality, or schedules. \no Unlike OCD, behaviors are ego-syntonic (seen as appropriate by the \nperson). \n \nTreatment Approaches \n• Psychotherapy (Mainstay):",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 25,
+            "page_label": "26"
+        }
+    },
+    {
+        "id": 97,
+        "content": "• Psychotherapy (Mainstay): \no Dialectical Behavior Therapy (DBT): Especially effective for borderline \npersonality disorder. \no Cognitive Behavioral Therapy (CBT): Targets distorted thought patterns \nand maladaptive behaviors. \no Schema Therapy: Restructures deeply ingrained dysfunctional beliefs. \no Group Therapy: Improves social skills and interpersonal functioning. \n• Pharmacological Support: \no No medications cure personality disorders, but drugs can treat comorbid \nsymptoms:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 25,
+            "page_label": "26"
+        }
+    },
+    {
+        "id": 98,
+        "content": "symptoms: \n▪ SSRIs: For anxiety or depression. \n▪ Mood stabilizers: For impulsivity and aggression. \n▪ Antipsychotics: For cognitive-perceptual distortions in schizotypal \nPD or severe BPD. \n• Long-Term Management: \no Focus on building insight, coping strategies, and interpersonal \neffectiveness. \no Requires patience, as progress is gradual and relapse common. \n \nCase Example",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 25,
+            "page_label": "26"
+        }
+    },
+    {
+        "id": 99,
+        "content": "A 24-year-old woman presents with unstable relationships—intense attachments \nfollowed by sudden breakups. She alternates between idealizing and devaluing \npartners. She reports episodes of self-harm after feeling abandoned and describes \nchronic emptiness and mood swings. \n• Diagnosis: Borderline Personality Disorder. \n• Treatment Plan: DBT, ongoing psychotherapy, SSRI for depressive symptoms, \nand structured crisis management plan. \n \n10. Neurocognitive Disorders (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 26,
+            "page_label": "27"
+        }
+    },
+    {
+        "id": 100,
+        "content": "10. Neurocognitive Disorders (Expanded) \nNeurocognitive disorders (NCDs) represent a group of conditions in which cognitive \nfunction is impaired beyond what is expected for normal aging. They are divided into \nacute and potentially reversible syndromes (such as delirium) and chronic, usually \nprogressive disorders (such as dementias). These conditions significantly affect \nmemory, attention, reasoning, language, and daily functioning, making them highly",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 26,
+            "page_label": "27"
+        }
+    },
+    {
+        "id": 101,
+        "content": "relevant in psychiatric and neurological practice. \n \nDelirium \nDefinition: \nDelirium is an acute, fluctuating disturbance of consciousness and cognition that \ndevelops over hours to days. It is often a medical emergency. \nCore Features: \n• Acute onset and fluctuating course (worse at night, often called \n“sundowning”). \n• Disturbance in attention and awareness (easily distracted, disoriented). \n• Cognitive impairment (memory, language, visuospatial skills).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 26,
+            "page_label": "27"
+        }
+    },
+    {
+        "id": 102,
+        "content": "• Altered perception (hallucinations, illusions, misinterpretations). \n• Sleep-wake cycle disruption. \nCauses (Mnemonic: I WATCH DEATH): \n• Infections (e.g., UTI, pneumonia). \n• Withdrawal (alcohol, benzodiazepines). \n• Acute metabolic disorders (electrolyte imbalance, hypoglycemia). \n• Trauma (head injury).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 26,
+            "page_label": "27"
+        }
+    },
+    {
+        "id": 103,
+        "content": "• CNS pathology (stroke, seizure, tumor). \n• Hypoxia. \n• Deficiencies (B12, thiamine). \n• Endocrine (thyroid, adrenal). \n• Acute vascular (MI, arrhythmias). \n• Toxins/drugs (anticholinergics, opioids). \n• Heavy metals. \nTreatment: \n• Identify and treat underlying cause. \n• Supportive care: hydration, nutrition, orientation cues (clocks, calendars, family \npresence). \n• Short-term antipsychotics (haloperidol, risperidone) for severe agitation.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 27,
+            "page_label": "28"
+        }
+    },
+    {
+        "id": 104,
+        "content": "• Avoid benzodiazepines unless delirium is due to alcohol/benzo withdrawal. \n \nDementia (Major Neurocognitive Disorders) \nDefinition: \nDementia is a chronic, progressive decline in memory and at least one other cognitive \ndomain (language, executive function, visuospatial skills, social cognition), severe \nenough to impair daily functioning. \nCommon Types: \n1. Alzheimer’s Disease (AD): \no Most common cause (60–70%). \no Gradual memory loss (especially short-term), disorientation, language",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 27,
+            "page_label": "28"
+        }
+    },
+    {
+        "id": 105,
+        "content": "impairment. \no Pathology: beta-amyloid plaques and tau neurofibrillary tangles. \no Risk factors: advanced age, APOE4 gene, head trauma. \n2. Vascular Dementia: \no Stepwise decline due to multiple strokes or chronic ischemia. \no Symptoms depend on brain region affected (motor deficits, executive \ndysfunction).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 27,
+            "page_label": "28"
+        }
+    },
+    {
+        "id": 106,
+        "content": "3. Lewy Body Dementia: \no Fluctuating cognition, visual hallucinations, Parkinsonism, REM sleep \nbehavior disorder. \no High sensitivity to antipsychotics. \n4. Frontotemporal Dementia (Pick’s Disease): \no Early changes in personality, behavior, or language, often before memory \ndecline. \no May present with disinhibition, apathy, or compulsive behaviors. \n5. Other causes: Parkinson’s disease dementia, Huntington’s disease, HIV-related \ndementia, prion diseases.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 28,
+            "page_label": "29"
+        }
+    },
+    {
+        "id": 107,
+        "content": "dementia, prion diseases. \n \nMild Neurocognitive Disorder (Mild Cognitive Impairment – MCI) \n• Memory or cognitive decline beyond normal aging but not severe enough to \nimpair daily living. \n• Many cases progress to dementia, but some remain stable. \n \nTreatment Approaches \nNon-Pharmacological: \n• Structured routines to reduce confusion. \n• Orientation aids (labels, clocks, calendars). \n• Cognitive stimulation therapy, occupational therapy. \n• Caregiver support and education. \nPharmacological:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 28,
+            "page_label": "29"
+        }
+    },
+    {
+        "id": 108,
+        "content": "Pharmacological: \n• Cholinesterase inhibitors (donepezil, rivastigmine, galantamine): Slow \ndecline in Alzheimer’s disease. \n• Memantine (NMDA receptor antagonist): Used for moderate to severe \nAlzheimer’s disease. \n• Antidepressants for comorbid depression or anxiety. \n• Antipsychotics (with caution) for severe agitation or psychosis in dementia. \nPrevention & Lifestyle Factors:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 28,
+            "page_label": "29"
+        }
+    },
+    {
+        "id": 109,
+        "content": "• Control cardiovascular risk factors (hypertension, diabetes, smoking). \n• Physical exercise, cognitive training, and healthy diet (Mediterranean diet) lower \nrisk. \n• Social engagement is protective against decline. \n \nNeurobiology & Pathophysiology \n• Alzheimer’s: Beta-amyloid deposition → synaptic dysfunction → neuronal death. \n• Vascular dementia: Ischemic damage → white matter lesions → disconnection \nof cortical pathways.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 29,
+            "page_label": "30"
+        }
+    },
+    {
+        "id": 110,
+        "content": "of cortical pathways. \n• Lewy Body Dementia: Alpha-synuclein aggregates disrupt dopamine and \nacetylcholine systems. \n• Frontotemporal Dementia: Atrophy of frontal/temporal lobes → impaired \nexecutive function and social behavior. \n \nCase Example \nAn 80-year-old retired teacher is brought in by her daughter due to progressive \nforgetfulness. She repeats questions, misplaces household items, and occasionally",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 29,
+            "page_label": "30"
+        }
+    },
+    {
+        "id": 111,
+        "content": "gets lost in familiar neighborhoods. Over the past year, she has struggled with cooking \nand managing finances. Mini-Mental State Exam (MMSE) score is 20/30, consistent with \nmoderate Alzheimer’s disease. \nTreatment Plan: \n• Initiation of donepezil to slow cognitive decline. \n• Structured daily routine with caregiver involvement. \n• Orientation aids (labels on doors, large calendar). \n• Education and support for family on disease progression and safety planning.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 29,
+            "page_label": "30"
+        }
+    },
+    {
+        "id": 112,
+        "content": "11. Child & Adolescent Psychiatry (Expanded) \nChild and adolescent psychiatry focuses on the diagnosis, treatment, and prevention \nof mental disorders that appear in childhood and adolescence. Early recognition is \ncritical since psychiatric conditions at this stage can impair social, academic, and \nemotional development, and often persist into adulthood if untreated.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 29,
+            "page_label": "30"
+        }
+    },
+    {
+        "id": 113,
+        "content": "Key Disorders in Childhood and Adolescence \n1. Attention-Deficit/Hyperactivity Disorder (ADHD) \n• Core Features: Inattention, hyperactivity, impulsivity. \n• Symptoms must be present in two or more settings (e.g., home and school). \n• Boys are diagnosed more often, but girls may present with more inattentive \nsymptoms. \n• Neurobiology: Linked to dopamine dysregulation and delayed maturation of \nprefrontal cortex. \n• Treatment: \no Behavioral interventions (parent training, classroom management).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 30,
+            "page_label": "31"
+        }
+    },
+    {
+        "id": 114,
+        "content": "o Medications: Stimulants (methylphenidate, amphetamines) are first-line; \nnon-stimulants (atomoxetine, guanfacine, clonidine) if contraindicated. \n \n2. Autism Spectrum Disorder (ASD) \n• Core Features: \no Deficits in social communication and interaction. \no Restricted, repetitive patterns of behavior, interests, or activities. \n• Presentation: Delayed speech, poor eye contact, lack of interest in peers, \nunusual fixations (e.g., spinning objects).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 30,
+            "page_label": "31"
+        }
+    },
+    {
+        "id": 115,
+        "content": "unusual fixations (e.g., spinning objects). \n• Neurobiology: Genetic basis; altered brain connectivity and early \nneurodevelopmental abnormalities. \n• Treatment: \no Early intervention programs (speech therapy, occupational therapy, \napplied behavior analysis). \no Educational support and structured routines. \no Medications may help manage irritability (e.g., risperidone, aripiprazole). \n \n3. Oppositional Defiant Disorder (ODD) & Conduct Disorder (CD) \n• ODD:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 30,
+            "page_label": "31"
+        }
+    },
+    {
+        "id": 116,
+        "content": "o Pattern of angry/irritable mood, argumentative/defiant behavior, \nlasting at least 6 months. \no Often directed toward authority figures. \n• CD: \no More severe; involves violating social norms and rights of others \n(aggression, property destruction, deceit, theft). \no May progress to antisocial personality disorder in adulthood. \n• Treatment: \no Parent management training, family therapy. \no Cognitive-behavioral therapy (CBT). \no Address comorbid ADHD or mood disorders.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 31,
+            "page_label": "32"
+        }
+    },
+    {
+        "id": 117,
+        "content": "o Address comorbid ADHD or mood disorders. \n \n4. Anxiety Disorders in Childhood \n• Types: Separation Anxiety Disorder, Social Anxiety Disorder, Generalized Anxiety \nDisorder. \n• Presentation: Excessive fear of separation from caregivers, school refusal, \nsomatic complaints (stomachaches, headaches). \n• Treatment: \no CBT (first-line). \no SSRIs for moderate to severe cases. \no Family involvement in treatment improves outcomes. \n \n5. Depression in Children & Adolescents",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 31,
+            "page_label": "32"
+        }
+    },
+    {
+        "id": 118,
+        "content": "5. Depression in Children & Adolescents \n• Presentation: Irritability may be more prominent than sadness. \n• Symptoms: withdrawal, declining academic performance, sleep and appetite \nchanges, suicidal ideation. \n• Treatment: \no Psychotherapy (CBT, interpersonal therapy). \no SSRIs (fluoxetine, escitalopram) are FDA-approved for adolescent \ndepression.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 31,
+            "page_label": "32"
+        }
+    },
+    {
+        "id": 119,
+        "content": "o Monitor closely for suicidal risk when initiating medications. \n \nDevelopmental Considerations \n• Disorders may present differently than in adults (e.g., irritability instead of \nsadness in depression). \n• Family dynamics, peer relationships, and school performance are central to \nassessment. \n• Collaboration with teachers and parents is essential for diagnosis and treatment \nplanning. \n \nCase Example \nA 10-year-old boy is brought to the clinic due to difficulty concentrating in class,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 32,
+            "page_label": "33"
+        }
+    },
+    {
+        "id": 120,
+        "content": "constant fidgeting, and impulsive behavior (blurting out answers, interrupting peers). \nHis symptoms occur both at home and school, impairing his academic progress. \nAssessment: ADHD, combined presentation. \nManagement: \n• Parent and teacher training in behavioral strategies. \n• Initiation of methylphenidate. \n• Regular follow-up to monitor effectiveness and side effects (e.g., appetite loss, \ninsomnia). \n \n12. Geriatric Psychiatry (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 32,
+            "page_label": "33"
+        }
+    },
+    {
+        "id": 121,
+        "content": "12. Geriatric Psychiatry (Expanded) \nGeriatric psychiatry is the subspecialty of psychiatry that addresses the mental health \nof older adults. With the global increase in life expectancy, psychiatric disorders in the \nelderly have become a major public health concern. Older patients present unique \nchallenges because of age-related physiological changes, multiple comorbidities, and \npsychosocial stressors such as loss of independence or bereavement. \n \nKey Areas in Geriatric Psychiatry",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 32,
+            "page_label": "33"
+        }
+    },
+    {
+        "id": 122,
+        "content": "Key Areas in Geriatric Psychiatry \n1. Dementia & Neurocognitive Disorders \n• Definition: Progressive decline in memory, executive function, and daily \nfunctioning.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 32,
+            "page_label": "33"
+        }
+    },
+    {
+        "id": 123,
+        "content": "• Types: \no Alzheimer’s Disease (most common; associated with amyloid plaques \nand tau tangles). \no Vascular Dementia (linked to cerebrovascular disease; stepwise decline). \no Lewy Body Dementia (visual hallucinations, parkinsonism, fluctuating \ncognition). \no Frontotemporal Dementia (early behavioral and language changes). \n• Clinical Features: Forgetfulness, impaired judgment, difficulty with daily tasks, \nbehavioral changes. \n• Treatment:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 33,
+            "page_label": "34"
+        }
+    },
+    {
+        "id": 124,
+        "content": "behavioral changes. \n• Treatment: \no Medications: Cholinesterase inhibitors (donepezil, rivastigmine, \ngalantamine) and memantine. \no Non-pharmacological: Cognitive stimulation, structured routines, \ncaregiver support. \n \n2. Late-Life Depression \n• Depression in older adults often presents with somatic symptoms (fatigue, \nappetite loss, insomnia) rather than overt sadness. \n• Risk Factors: Chronic illness, social isolation, bereavement, functional decline.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 33,
+            "page_label": "34"
+        }
+    },
+    {
+        "id": 125,
+        "content": "• Clinical Concern: Depression is a major risk factor for suicide in the elderly, \nespecially men over 65. \n• Treatment: \no SSRIs are generally first-line (sertraline, citalopram), but clinicians must \nmonitor for hyponatremia and drug interactions. \no Psychotherapy (CBT, interpersonal therapy, grief counseling). \no Electroconvulsive therapy (ECT) may be used in severe, treatment-\nresistant cases. \n \n3. Anxiety Disorders in Older Adults",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 33,
+            "page_label": "34"
+        }
+    },
+    {
+        "id": 126,
+        "content": "3. Anxiety Disorders in Older Adults \n• Common forms: Generalized Anxiety Disorder, Phobias, and Panic Disorder.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 33,
+            "page_label": "34"
+        }
+    },
+    {
+        "id": 127,
+        "content": "• Often co-exist with medical illnesses such as cardiovascular disease or chronic \npain. \n• Management: \no SSRIs and SNRIs are preferred. \no Benzodiazepines should be avoided or minimized due to risk of \nsedation, falls, and cognitive impairment. \no Relaxation techniques and supportive psychotherapy are useful adjuncts. \n \n4. Psychosis in the Elderly \n• Causes include late-onset schizophrenia, dementia-related psychosis, and \ndelirium.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 34,
+            "page_label": "35"
+        }
+    },
+    {
+        "id": 128,
+        "content": "delirium. \n• Delirium (acute confusion, fluctuating consciousness, inattention) is common \nin hospitalized elderly patients and often reversible once the underlying cause \n(e.g., infection, metabolic imbalance, medication side effects) is addressed. \n• Treatment: \no Low-dose atypical antipsychotics (e.g., quetiapine, risperidone) may be \nused cautiously. \no Careful monitoring due to increased risk of stroke and mortality in \ndementia patients on antipsychotics. \n \n5. Grief & Bereavement",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 34,
+            "page_label": "35"
+        }
+    },
+    {
+        "id": 129,
+        "content": "5. Grief & Bereavement \n• Grief is a natural response to loss, but prolonged or complicated grief may \nresemble major depression. \n• Differentiation is key: \no Grief typically involves waves of sadness tied to reminders of the \ndeceased, with preserved self-esteem. \no Depression is more pervasive and involves hopelessness and \nworthlessness. \n• Treatment: Supportive therapy, bereavement counseling, and community \nengagement.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 34,
+            "page_label": "35"
+        }
+    },
+    {
+        "id": 130,
+        "content": "6. Polypharmacy in the Elderly \n• Older adults often take multiple medications for chronic conditions, which \nincreases risk of drug-drug interactions, side effects, and medication \nnonadherence. \n• Common psychiatric medication risks: \no SSRIs → hyponatremia, falls. \no Antipsychotics → metabolic syndrome, cardiac effects. \no Benzodiazepines → cognitive decline, falls. \n• Best Practice: Start low, go slow, and monitor regularly. \n \nCase Example",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 35,
+            "page_label": "36"
+        }
+    },
+    {
+        "id": 131,
+        "content": "Case Example \nA 75-year-old widowed man presents with low mood, loss of appetite, and social \nwithdrawal following the death of his spouse six months ago. He denies suicidal \nideation but feels life is \"empty. \" \nAssessment: Distinguishing between normal grief and major depressive disorder. \nManagement: \n• Supportive counseling and grief therapy. \n• Initiation of sertraline due to persistent symptoms impairing daily functioning. \n• Encouragement of social activities and family involvement.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 35,
+            "page_label": "36"
+        }
+    },
+    {
+        "id": 132,
+        "content": "Clinical Pearls \n• Psychiatric symptoms in older adults may be misattributed to aging — careful \nevaluation is necessary. \n• Always consider medical and medication-related causes of psychiatric \nsymptoms. \n• Elderly patients respond well to a combination of biological, psychological, \nand social interventions. \n \n13. Psychopharmacology (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 35,
+            "page_label": "36"
+        }
+    },
+    {
+        "id": 133,
+        "content": "Psychopharmacology is the study and clinical use of medications that affect the brain \nand behavior. It is a cornerstone of modern psychiatry, allowing clinicians to target the \nbiological underpinnings of mental illness. \nMedications are selected based on diagnosis, symptom profile, patient history, \ncomorbidities, and side effect tolerability. A key principle is to balance therapeutic \nbenefits with potential risks through careful monitoring. \n \n1. Antidepressants",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 36,
+            "page_label": "37"
+        }
+    },
+    {
+        "id": 134,
+        "content": "1. Antidepressants \na. Selective Serotonin Reuptake Inhibitors (SSRIs) \n• Examples: Fluoxetine, Sertraline, Escitalopram, Paroxetine. \n• Mechanism: Block serotonin reuptake, increasing serotonin availability. \n• Uses: First-line for depression, anxiety disorders, OCD, PTSD. \n• Side Effects: GI upset, insomnia, headache, sexual dysfunction, hyponatremia \nin elderly. \n• Clinical Note: Risk of serotonin syndrome when combined with other \nserotonergic drugs.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 36,
+            "page_label": "37"
+        }
+    },
+    {
+        "id": 135,
+        "content": "serotonergic drugs. \nb. Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs) \n• Examples: Venlafaxine, Duloxetine, Desvenlafaxine. \n• Uses: Depression, generalized anxiety disorder, neuropathic pain, fibromyalgia. \n• Side Effects: Hypertension, sweating, nausea, withdrawal symptoms if abruptly \nstopped. \nc. Tricyclic Antidepressants (TCAs) \n• Examples: Amitriptyline, Nortriptyline, Imipramine. \n• Uses: Treatment-resistant depression, chronic pain, migraines.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 36,
+            "page_label": "37"
+        }
+    },
+    {
+        "id": 136,
+        "content": "• Side Effects: Anticholinergic (dry mouth, constipation, urinary retention), \northostatic hypotension, cardiac arrhythmias. \n• Clinical Note: Dangerous in overdose due to cardiotoxicity. \nd. Monoamine Oxidase Inhibitors (MAOIs) \n• Examples: Phenelzine, Tranylcypromine. \n• Uses: Atypical depression, treatment-resistant depression.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 36,
+            "page_label": "37"
+        }
+    },
+    {
+        "id": 137,
+        "content": "• Side Effects: Hypertensive crisis when combined with tyramine-rich foods \n(“cheese effect”), insomnia, weight gain. \n• Clinical Note: Require dietary restrictions and careful drug interactions \nmonitoring. \n \n2. Antipsychotics \na. Typical (First-Generation) Antipsychotics \n• Examples: Haloperidol, Chlorpromazine, Fluphenazine. \n• Mechanism: Strong dopamine D2 receptor antagonists. \n• Uses: Schizophrenia (positive symptoms), acute agitation, delirium.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 37,
+            "page_label": "38"
+        }
+    },
+    {
+        "id": 138,
+        "content": "• Side Effects: Extrapyramidal symptoms (dystonia, akathisia, parkinsonism), \ntardive dyskinesia, neuroleptic malignant syndrome. \nb. Atypical (Second-Generation) Antipsychotics \n• Examples: Risperidone, Olanzapine, Quetiapine, Clozapine, Aripiprazole. \n• Mechanism: Dopamine and serotonin receptor modulation. \n• Uses: Schizophrenia (positive & negative symptoms), bipolar disorder, adjunct in \ndepression. \n• Side Effects: Weight gain, metabolic syndrome, sedation, QT prolongation.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 37,
+            "page_label": "38"
+        }
+    },
+    {
+        "id": 139,
+        "content": "• Special Note: Clozapine is highly effective in treatment-resistant schizophrenia \nbut requires regular blood monitoring due to risk of agranulocytosis. \n \n3. Mood Stabilizers \n• Lithium: \no Gold standard for bipolar disorder. \no Reduces risk of suicide. \no Side Effects: Tremor, polyuria, hypothyroidism, renal impairment, toxicity \nrisk. \no Requires regular blood monitoring. \n• Valproate (Divalproex): \no Used in bipolar disorder (mania) and epilepsy.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 37,
+            "page_label": "38"
+        }
+    },
+    {
+        "id": 140,
+        "content": "o Side Effects: Weight gain, liver toxicity, teratogenicity (neural tube \ndefects). \n• Lamotrigine: \no Effective for bipolar depression and mood stabilization. \no Side Effects: Risk of Stevens-Johnson syndrome (life-threatening rash). \n \n4. Anxiolytics \n• Benzodiazepines (e.g., Diazepam, Lorazepam, Alprazolam): \no Rapid relief of anxiety, panic, insomnia. \no Risk: Dependence, tolerance, withdrawal seizures, sedation, falls in \nelderly. \no Best for short-term use. \n• Buspirone:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 38,
+            "page_label": "39"
+        }
+    },
+    {
+        "id": 141,
+        "content": "o Best for short-term use. \n• Buspirone: \no Non-benzodiazepine anxiolytic. \no Mechanism: Partial serotonin agonist. \no Advantages: Non-sedating, non-addictive. \no Drawback: Takes 2–4 weeks to become effective. \n \n5. Common Side Effects Across Psychotropics \n• Weight Gain & Metabolic Syndrome: Especially with atypical antipsychotics. \n• Movement Disorders: EPS and tardive dyskinesia with typical antipsychotics. \n• Sexual Dysfunction: Common with SSRIs and SNRIs.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 38,
+            "page_label": "39"
+        }
+    },
+    {
+        "id": 142,
+        "content": "• Cognitive Effects: Sedation with benzodiazepines and anticholinergic burden \nwith TCAs. \n \nCase Example \nA 35-year-old woman with severe major depression fails two trials of SSRIs. She is \nstarted on venlafaxine (SNRI) with partial improvement but persistent insomnia. \nQuetiapine is later added as an adjunctive atypical antipsychotic, which improves sleep \nand mood. Regular monitoring is initiated for metabolic side effects.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 38,
+            "page_label": "39"
+        }
+    },
+    {
+        "id": 143,
+        "content": "Clinical Pearls \n• Start low, go slow — especially in elderly patients. \n• Monitor for drug interactions, especially with polypharmacy. \n• Always weigh benefits vs. risks and involve patients in shared decision-making. \n \n14. Psychotherapy Modalities (Expanded) \nPsychotherapy is a core component of psychiatric treatment that focuses on \npsychological and behavioral interventions rather than medications. It helps patients",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 39,
+            "page_label": "40"
+        }
+    },
+    {
+        "id": 144,
+        "content": "gain insight, develop coping strategies, and modify maladaptive patterns of thinking, \nfeeling, and behavior. \nUnlike a one-size-fits-all approach, psychotherapy is tailored to the individual’s \nneeds, diagnosis, personality, and social environment. The following are the most \nwidely used evidence-based modalities in modern psychiatry. \n \n1. Cognitive Behavioral Therapy (CBT) \n• Core Principle: Thoughts, emotions, and behaviors are interconnected.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 39,
+            "page_label": "40"
+        }
+    },
+    {
+        "id": 145,
+        "content": "Maladaptive thoughts lead to negative emotions and unhelpful behaviors. \n• Goals: Identify and restructure distorted thought patterns (“cognitive \ndistortions”), challenge unhelpful beliefs, and replace them with adaptive ones. \n• Techniques: \no Cognitive restructuring (challenging irrational beliefs). \no Exposure therapy (gradual confrontation with feared situations). \no Behavioral activation (increasing rewarding activities).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 39,
+            "page_label": "40"
+        }
+    },
+    {
+        "id": 146,
+        "content": "• Clinical Uses: Depression, anxiety disorders, PTSD, OCD, eating disorders, \ninsomnia. \n• Example: A patient with panic disorder learns to challenge catastrophic \nthoughts (“I am dying”) and practice breathing techniques during panic attacks. \n \n2. Psychodynamic Therapy",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 39,
+            "page_label": "40"
+        }
+    },
+    {
+        "id": 147,
+        "content": "• Core Principle: Mental distress is rooted in unconscious conflicts and \nunresolved early experiences. \n• Goals: Increase self-awareness and insight into how past relationships and \nexperiences shape current functioning. \n• Techniques: \no Free association (encouraging patients to say whatever comes to mind). \no Interpretation of dreams and transference. \no Exploration of defense mechanisms (e.g., repression, denial, projection).",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 40,
+            "page_label": "41"
+        }
+    },
+    {
+        "id": 148,
+        "content": "• Clinical Uses: Personality disorders, chronic relationship difficulties, unresolved \ntrauma, depression. \n• Example: A patient with recurrent failed relationships learns how early parental \nneglect influences their fear of abandonment. \n \n3. Family Therapy \n• Core Principle: The family is seen as a system, where the behavior of one \nmember affects the entire unit. \n• Goals: Improve communication, resolve conflicts, and strengthen family \nsupport. \n• Techniques:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 40,
+            "page_label": "41"
+        }
+    },
+    {
+        "id": 149,
+        "content": "support. \n• Techniques: \no Structural family therapy (reorganizing unhealthy hierarchies). \no Strategic therapy (changing family interaction patterns). \no Psychoeducation about mental illness. \n• Clinical Uses: Childhood behavioral problems (ADHD, oppositional defiant \ndisorder), eating disorders, substance abuse, schizophrenia. \n• Example: In a family where a teenager struggles with substance use, therapy \nexplores parental conflicts and introduces healthier communication patterns.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 40,
+            "page_label": "41"
+        }
+    },
+    {
+        "id": 150,
+        "content": "4. Group Therapy \n• Core Principle: Healing occurs through shared experiences, peer support, \nand feedback in a safe, structured environment. \n• Goals: Build social skills, reduce isolation, and provide mutual encouragement.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 40,
+            "page_label": "41"
+        }
+    },
+    {
+        "id": 151,
+        "content": "• Techniques: \no Psychoeducational groups (teaching coping strategies). \no Support groups (mutual sharing of struggles, e.g., addiction recovery). \no Skills training (dialectical behavior therapy groups for borderline \npersonality disorder). \n• Clinical Uses: Substance use disorders, depression, PTSD, eating disorders, \nsocial anxiety. \n• Example: A patient recovering from alcohol dependence shares their challenges \nwith peers, learns relapse prevention strategies, and feels validated by group",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 41,
+            "page_label": "42"
+        }
+    },
+    {
+        "id": 152,
+        "content": "support. \n \nOther Modalities Worth Noting \n• Dialectical Behavior Therapy (DBT): A specialized form of CBT for borderline \npersonality disorder, emphasizing emotion regulation, mindfulness, and distress \ntolerance. \n• Acceptance and Commitment Therapy (ACT): Focuses on psychological \nflexibility, mindfulness, and value-based living. \n• Exposure and Response Prevention (ERP): A CBT variant particularly effective \nfor OCD. \n \nCase Example",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 41,
+            "page_label": "42"
+        }
+    },
+    {
+        "id": 153,
+        "content": "for OCD. \n \nCase Example \nA 30-year-old woman with generalized anxiety disorder reports persistent worries, \nmuscle tension, and insomnia. She begins CBT, where she learns to identify automatic \nnegative thoughts (“Something bad will happen if I relax”), practices relaxation \ntechniques, and gradually faces anxiety-provoking situations. After 12 weeks, her \nsymptoms significantly improve. \n \nClinical Pearls \n• Psychotherapy can be standalone or combined with medication for optimal \noutcomes.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 41,
+            "page_label": "42"
+        }
+    },
+    {
+        "id": 154,
+        "content": "outcomes. \n• The therapeutic relationship itself is a major factor in success.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 41,
+            "page_label": "42"
+        }
+    },
+    {
+        "id": 155,
+        "content": "• Cultural sensitivity is vital; therapy must respect patients’ values and \nbackgrounds. \n• Some therapies (CBT, DBT) are highly structured and time-limited, while others \n(psychodynamic therapy) may be longer-term. \n \n15. Psychiatric Emergencies (Expanded) \nPsychiatric emergencies are acute disturbances in thought, mood, behavior, or \nsocial relationships that pose an immediate risk to the patient or others. These",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 42,
+            "page_label": "43"
+        }
+    },
+    {
+        "id": 156,
+        "content": "situations require rapid assessment, stabilization, and intervention to ensure safety \nand prevent serious consequences. \n \n1. Acute Psychosis \n• Presentation: Hallucinations, delusions, disorganized behavior, impaired reality \ntesting. Patients may be agitated, paranoid, or withdrawn. \n• Causes: Schizophrenia, schizoaffective disorder, bipolar disorder, severe \ndepression, substance intoxication or withdrawal, delirium, or medical illness. \n• Management:",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 42,
+            "page_label": "43"
+        }
+    },
+    {
+        "id": 157,
+        "content": "• Management: \no Ensure a safe environment (remove dangerous objects, minimize \nstimuli). \no Use verbal de-escalation techniques before medication. \no Pharmacological: Antipsychotics (haloperidol, risperidone) and \nbenzodiazepines (lorazepam) for agitation. \no Hospitalization if the patient lacks insight, is gravely disabled, or poses \ndanger to self/others. \n \n2. Suicidal Crises \n• Warning Signs: Expressing hopelessness, giving away possessions, sudden",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 42,
+            "page_label": "43"
+        }
+    },
+    {
+        "id": 158,
+        "content": "calmness after severe depression, explicit suicidal statements. \n• Risk Factors: Prior attempts, psychiatric illness (especially depression, bipolar \ndisorder, schizophrenia), substance abuse, chronic illness, social isolation. \n• Assessment: \no Ask directly about suicidal thoughts, intent, and plan.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 42,
+            "page_label": "43"
+        }
+    },
+    {
+        "id": 159,
+        "content": "o Evaluate access to means (firearms, medications). \n• Management: \no Ensure constant observation if risk is imminent. \no Remove lethal means. \no Crisis intervention and immediate psychiatric evaluation. \no Hospitalization may be voluntary or involuntary if risk is high. \no Initiate treatment (antidepressants, psychotherapy, safety planning). \n \n3. Violent or Aggressive Behavior \n• Presentation: Verbal threats, physical aggression, destruction of property.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 43,
+            "page_label": "44"
+        }
+    },
+    {
+        "id": 160,
+        "content": "• Causes: Psychosis, mania, intoxication (alcohol, stimulants), withdrawal, \ndelirium, personality disorders. \n• De-escalation Strategies: \no Maintain calm, non-threatening demeanor. \no Use simple, clear instructions. \no Keep safe distance and exit routes. \n• Pharmacological: \no Benzodiazepines (lorazepam, diazepam). \no Antipsychotics (haloperidol, olanzapine). \n• Last Resort: Physical restraints or seclusion — only if all other measures fail and \nsafety is at risk, with close monitoring.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 43,
+            "page_label": "44"
+        }
+    },
+    {
+        "id": 161,
+        "content": "safety is at risk, with close monitoring. \n \n4. Severe Substance Withdrawal Syndromes \n• Alcohol Withdrawal: Tremors, sweating, anxiety, seizures, delirium tremens \n(DTs: confusion, autonomic instability, hallucinations). \no Management: Benzodiazepines are first-line; thiamine to prevent \nWernicke’s encephalopathy. \n• Opioid Withdrawal: Lacrimation, rhinorrhea, muscle aches, diarrhea, \npiloerection.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 43,
+            "page_label": "44"
+        }
+    },
+    {
+        "id": 162,
+        "content": "o Management: Buprenorphine or methadone taper; clonidine for \nautonomic symptoms. \n• Benzodiazepine Withdrawal: Anxiety, tremors, seizures, insomnia. \no Management: Gradual tapering with long-acting benzodiazepines. \n• Stimulant Withdrawal: Fatigue, depression, suicidal ideation. \no Management: Supportive care, psychiatric monitoring. \n \n5. General Principles of Managing Psychiatric Emergencies \n• Immediate Priorities: \no Safety of the patient and staff.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 44,
+            "page_label": "45"
+        }
+    },
+    {
+        "id": 163,
+        "content": "o Safety of the patient and staff. \no Rapid stabilization of acute symptoms. \no Rule out medical causes (infection, metabolic disturbances, \nintoxication). \n• Hospitalization: Indicated when patients are at high risk of harm or unable to \ncare for themselves. \n• Crisis Intervention: Short-term strategies to reduce immediate distress, \nenhance coping, and mobilize support systems. \n \nCase Example \nA 29-year-old man with a history of schizophrenia is brought to the ER by police after",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 44,
+            "page_label": "45"
+        }
+    },
+    {
+        "id": 164,
+        "content": "threatening neighbors, claiming they are “demons. ” He is pacing, shouting, and refuses \nto cooperate. \nManagement: \n• The team ensures safety by placing him in a quiet room with security on standby. \n• Verbal de-escalation is attempted but unsuccessful. \n• Intramuscular haloperidol and lorazepam are administered for rapid calming. \n• He is admitted involuntarily to a psychiatric unit for stabilization and medication \nadjustment. \n \nClinical Pearls",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 44,
+            "page_label": "45"
+        }
+    },
+    {
+        "id": 165,
+        "content": "• Always assume medical causes first in acute psychiatric presentations \n(delirium, hypoglycemia, infections). \n• Directly asking about suicide does not increase risk — it improves \nassessment. \n• Effective emergency psychiatry requires multidisciplinary teamwork between \npsychiatrists, ER physicians, nurses, and security staff. \n• Long-term care planning (medications, follow-up, therapy) must begin as soon \nas the crisis is stabilized. \n \n16. Forensic Psychiatry (Expanded)",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 45,
+            "page_label": "46"
+        }
+    },
+    {
+        "id": 166,
+        "content": "16. Forensic Psychiatry (Expanded) \nForensic psychiatry is the subspecialty at the intersection of psychiatry and the law. It \napplies psychiatric knowledge to legal issues, addressing questions about criminal \nresponsibility, competency, risk, and the management of mentally ill individuals within \nthe legal system. \n \n1. Core Roles of Forensic Psychiatry \n1. Competency Evaluations \no Competency to Stand Trial (CST): Determines whether a defendant can",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 45,
+            "page_label": "46"
+        }
+    },
+    {
+        "id": 167,
+        "content": "understand legal proceedings and assist in their defense. \no Competency to Consent: Assesses whether individuals can provide \ninformed consent for treatment, research, or medical decisions. \n2. Criminal Responsibility & Insanity Defense \no Insanity Defense: Evaluates whether a defendant was legally insane at \nthe time of the crime, meaning they could not appreciate the nature, \nquality, or wrongfulness of their actions. \no Standards may vary by jurisdiction (e.g., M’Naghten Rule, Durham Rule,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 45,
+            "page_label": "46"
+        }
+    },
+    {
+        "id": 168,
+        "content": "Model Penal Code). \n3. Risk Assessment \no Evaluates the likelihood of future violence, recidivism, or self-harm. \no Tools: HCR-20 (Historical-Clinical-Risk), PCL-R (Psychopathy \nChecklist-Revised). \no Used in parole hearings, sentencing, and civil commitment cases.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 45,
+            "page_label": "46"
+        }
+    },
+    {
+        "id": 169,
+        "content": "4. Civil Litigation Cases \no Personal Injury: Assessing psychiatric damages following trauma (e.g., \nPTSD). \no Malpractice: Determining psychological impact of medical negligence. \no Fitness for Duty / Disability Claims: Evaluating capacity to work or \nqualify for benefits. \n5. Corrections Psychiatry \no Providing treatment for psychiatric disorders within jails and prisons. \no Addressing suicide prevention, medication management, and \nrehabilitation. \n \n2. Ethical Considerations",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 46,
+            "page_label": "47"
+        }
+    },
+    {
+        "id": 170,
+        "content": "rehabilitation. \n \n2. Ethical Considerations \n• Dual Agency: A forensic psychiatrist may face conflict between serving the \npatient’s best interests and meeting the legal system’s requirements. \n• Objectivity: Unlike clinical psychiatry, the forensic role is not therapeutic — the \npsychiatrist serves as an evaluator for the court. \n• Confidentiality: Patients must be informed that what they disclose in forensic \nevaluations is not protected in the same way as in therapy.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 46,
+            "page_label": "47"
+        }
+    },
+    {
+        "id": 171,
+        "content": "3. Special Populations in Forensic Psychiatry \n• Juvenile Offenders: Assessing competency, culpability, and rehabilitation \npotential. \n• Sex Offenders: Evaluations for risk of reoffending and treatment planning. \n• Mentally Ill Offenders: Determining fitness for trial, diversion to psychiatric \ntreatment instead of incarceration. \n \n4. Case Example \nA 35-year-old man is charged with assault after attacking a stranger. During evaluation,",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 46,
+            "page_label": "47"
+        }
+    },
+    {
+        "id": 172,
+        "content": "he claims that the victim was a “demon sent to kill him. ” He is diagnosed with \nschizophrenia.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 46,
+            "page_label": "47"
+        }
+    },
+    {
+        "id": 173,
+        "content": "• Competency to Stand Trial: He is unable to understand court proceedings or \nassist his attorney. \n• Criminal Responsibility: At the time of the assault, his delusions impaired his \nability to know the wrongfulness of his actions. \n• Outcome: The court accepts an insanity defense, and he is committed to a \nsecure psychiatric facility instead of prison. \n \n5. Clinical Pearls \n• Forensic psychiatry differs from general psychiatry: the client is the legal \nsystem, not the patient.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 47,
+            "page_label": "48"
+        }
+    },
+    {
+        "id": 174,
+        "content": "system, not the patient. \n• The insanity defense is rare and used in less than 1% of criminal cases. \n• Risk assessment is not about predicting violence with certainty but estimating \nprobability based on known factors. \n• Forensic psychiatrists often provide expert testimony in court and must \ncommunicate clearly with judges, lawyers, and juries. \n \n17. Global Mental Health & Ethics (Expanded) \n \n1. Global Burden of Mental Illness",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 47,
+            "page_label": "48"
+        }
+    },
+    {
+        "id": 175,
+        "content": "1. Global Burden of Mental Illness \n• Mental illness is among the leading causes of disability worldwide, with \nconditions like depression, anxiety, and schizophrenia contributing heavily to the \nglobal Disability-Adjusted Life Years (DALYs). \n• According to the World Health Organization (WHO), nearly 1 in 8 people \nworldwide experience some form of mental disorder. \n• Low- and middle-income countries (LMICs) face the greatest treatment gap —",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 47,
+            "page_label": "48"
+        }
+    },
+    {
+        "id": 176,
+        "content": "in some regions, up to 80–90% of individuals with mental illness receive no \nformal treatment. \n• The economic impact is staggering, with mental health conditions projected to \ncost the global economy trillions in lost productivity by 2030. \n \n2. Barriers to Global Mental Health Care \n1. Stigma and Discrimination",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 47,
+            "page_label": "48"
+        }
+    },
+    {
+        "id": 177,
+        "content": "o Many cultures attach shame to mental illness, discouraging individuals \nfrom seeking help. \no Misconceptions (e.g., mental illness as spiritual weakness or moral \nfailing) persist in many societies. \n2. Limited Resources \no Few trained psychiatrists and mental health professionals per capita in \nLMICs. \no In some countries, there are fewer than 1 psychiatrist per 100,000 \npeople. \n3. Cultural Differences \no Expressions of distress differ: for example, in some Asian and African",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 48,
+            "page_label": "49"
+        }
+    },
+    {
+        "id": 178,
+        "content": "cultures, depression may be described as physical symptoms (e.g., \nfatigue, headaches) rather than sadness. \no Western diagnostic models (DSM-5, ICD-11) may not always align \nperfectly with local beliefs and idioms of distress. \n4. Access to Care \no Rural populations face long distances to clinics. \no High costs of psychiatric medications or therapies. \no Limited integration of mental health into primary care systems. \n \n3. Ethical Issues in Psychiatry \n1. Autonomy",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 48,
+            "page_label": "49"
+        }
+    },
+    {
+        "id": 179,
+        "content": "3. Ethical Issues in Psychiatry \n1. Autonomy \no Respecting patient decision-making is central, but impaired insight in \npsychiatric illness complicates this. \no Example: Patients refusing life-saving medication due to delusions. \n2. Involuntary Hospitalization \no Balancing individual rights vs. public safety. \no Ethical dilemmas arise when patients are admitted against their will due \nto suicidal or violent risk. \n3. Confidentiality",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 48,
+            "page_label": "49"
+        }
+    },
+    {
+        "id": 180,
+        "content": "o Protecting patient privacy is critical, but limits exist when patients pose \ndanger to themselves or others. \no Example: The Tarasoff case established the “duty to warn” in some \njurisdictions. \n4. Resource Allocation \no In global health, scarce psychiatric resources raise questions of equity \nand fairness. \no Who receives care first in systems with limited capacity? \n \n4. Future Directions in Global Psychiatry \n1. Digital Psychiatry \no Telepsychiatry expands access in underserved regions.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 49,
+            "page_label": "50"
+        }
+    },
+    {
+        "id": 181,
+        "content": "o Mobile apps for mood tracking, CBT exercises, and crisis helplines are \nbecoming widely used. \no Example: Smartphone-based screening tools for depression in rural \nAfrica. \n2. Artificial Intelligence (AI) \no AI chatbots for mental health triage and support. \no Predictive models for suicide prevention using social media or health \nrecord data. \no Ethical concern: ensuring privacy, data security, and bias reduction in \nAI models. \n3. Personalized Psychiatry",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 49,
+            "page_label": "50"
+        }
+    },
+    {
+        "id": 182,
+        "content": "AI models. \n3. Personalized Psychiatry \no Moving beyond “one-size-fits-all” treatments toward genomic testing, \nbiomarkers, and individualized medication plans. \no Example: Pharmacogenomics guiding antidepressant choice. \n4. Community-Based Models \no Training non-specialist health workers to deliver basic mental health \ncare (the “task-shifting” model). \no Integrating mental health into schools, workplaces, and primary care.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 49,
+            "page_label": "50"
+        }
+    },
+    {
+        "id": 183,
+        "content": "5. Case Example \nA 19-year-old student in rural India develops severe depression and suicidal thoughts. \n• Challenges: stigma from family, lack of local psychiatrists, and long travel \ndistances to the nearest hospital. \n• Intervention: A telepsychiatry program connects him with a psychiatrist in an \nurban center. He receives a diagnosis, counseling via video, and is prescribed \naffordable generic SSRIs. \n• Outcome: With follow-up care, his symptoms improve, and he returns to school.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 50,
+            "page_label": "51"
+        }
+    },
+    {
+        "id": 184,
+        "content": "6. Clinical Pearls \n• Global mental health emphasizes equity, access, and cultural sensitivity. \n• Ethics in psychiatry involves balancing autonomy, beneficence, and justice in \ncomplex scenarios. \n• Future directions point toward a blend of technology, personalized medicine, \nand community engagement. \n• Addressing stigma and resource gaps remains the biggest challenge in global \npsychiatry.",
+        "metadata": {
+            "producer": "Microsoft® Word LTSC",
+            "creator": "Microsoft® Word LTSC",
+            "creationdate": "2025-09-30T17:17:55+05:00",
+            "author": "Ramzan Ali",
+            "moddate": "2025-09-30T17:17:55+05:00",
+            "source": "data/raw\\expert_psychiatry_data.pdf",
+            "total_pages": 51,
+            "page": 50,
+            "page_label": "51"
+        }
+    }
+]
